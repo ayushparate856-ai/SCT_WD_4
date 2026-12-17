@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillCraft Technology - Quiz Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <header>
+            <h1>SkillCraft Technology</h1>
+            <h2>Interactive Quiz Game</h2>
+            <p>Test Your Knowledge!</p>
+        </header>
+
+        <!-- Quiz Area -->
+        <div id="quiz-box">
+
+            <div class="quiz-info">
+                <span id="question-number">Question 1</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h3 id="question">Question appears here</h3>
+
+            <p id="question-type"></p>
+
+            <div id="answer-container"></div>
+
+            <p id="feedback"></p>
+
+            <div class="buttons">
+                <button id="prev-btn">Previous</button>
+                <button id="next-btn">Next</button>
+            </div>
+
+        </div>
+
+        <!-- Result Area -->
+        <div id="result-box" class="hidden">
+            <h2>Quiz Completed!</h2>
+
+            <div class="result-circle">
+                <span id="final-score">0%</span>
+            </div>
+
+            <h3 id="result-message"></h3>
+
+            <p id="score-details"></p>
+
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+
+        <footer>
+            © 2026 SkillCraft Technology
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
